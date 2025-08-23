@@ -72,7 +72,7 @@ namespace DoctorsApplication.Controllers
             ViewBag.totalNumberOfPages = totalNumberOfPages;
             ViewBag.currentPage = currentPage;
 
-            doctorsInfo = doctorsInfo.Skip((page - 1) * 8).Take(4).ToList();
+            doctorsInfo = doctorsInfo.Skip((page - 1) * 8).Take(8).ToList();
 
             return View(doctorsInfo.ToList());
         }
